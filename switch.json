@@ -1,0 +1,65 @@
+{
+    "version": "v1.0.0",
+    "switchs": {
+        "201810130001": {
+            "switchId": "201810130001",
+            "switchCode": "TANTU-SW-WEB-DETAIL-0001",
+            "switchName": "DetailPageSW",
+            "switchDes": "商品详情页新旧版页面切换开关",
+            "switchState": 1,
+            "switchDefState": 0,
+            "whitelist": [],
+            "platforms": {
+                "mobile": {
+                    "IOS": {
+                        "zzc": {
+                            "configs": [
+                                {
+                                    "sysVersions": [
+                                        {
+                                            "start": "19",
+                                            "end": "xxx"
+                                        }
+                                    ],
+                                    "appVersions": [
+                                        {
+                                            "start": "5.3.0",
+                                            "end": "xxx"
+                                        }
+                                    ],
+                                    "channels": [
+                                        "zuzuCheJenkinsBuild"
+                                    ],
+                                    "deviceType": [
+                                        "all"
+                                    ]
+                                }
+                            ]
+                        },
+                        "tantutravel": {},
+                        "tantumap": {},
+                        "wechat": {},
+                        "browser": {}
+                    },
+                    "Android": {}
+                },
+                "pc": {
+                    "configs": [
+                        {
+                            "engine": [
+                                {
+                                    "name": "Trident",
+                                    "start": "19",
+                                    "end": "xxx"
+                                }
+                            ],
+                            "channels": [
+                                "zuzuCheJenkinsBuild"
+                            ]
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}
